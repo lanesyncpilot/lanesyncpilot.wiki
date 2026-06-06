@@ -1,5 +1,3 @@
-# Installation
-
 This guide covers installing **LaneSync Pilot** on a compatible comma device.
 
 ---
@@ -10,6 +8,7 @@ Before installing LaneSync Pilot, ensure you have:
 
 ## Supported Hardware
 
+- comma 4  (Recommended)
 - comma 3X (Recommended)
 - comma 3
 
