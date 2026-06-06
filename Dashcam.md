@@ -292,8 +292,10 @@ Planned support:
 
 | Device | Supported |
 |----------|----------|
+| comma 4 | ✓ |
 | comma 3 | ✓ |
 | comma 3X | ✓ |
+
 
 ---
 
