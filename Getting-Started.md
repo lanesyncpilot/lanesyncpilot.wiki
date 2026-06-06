@@ -27,9 +27,9 @@ LaneSync Pilot helps vehicles become more aware of their surroundings by combini
 
 Supported devices include:
 
+- comma 4
 - comma 3X
 - comma 3
-- comma 4
 
 Older hardware may not support all features.
 
