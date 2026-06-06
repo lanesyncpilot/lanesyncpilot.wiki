@@ -1,5 +1,3 @@
-# Getting Started
-
 Welcome to **LaneSync Pilot**.
 
 This guide will walk you through installing, configuring, and using LaneSync Pilot for the first time.
