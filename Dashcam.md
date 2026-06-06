@@ -141,7 +141,12 @@ Planned options:
 | Free | 7 Days | $0.00 USD |
 | Standard | 30 Days | $4.99 USD |
 | Premium | 365 Days | $7.99 USD |
-| Unlimited | Future |
+| Unlimited | Future | $9.99 USD |
+
+Prices are per Month...
+
+
+
 
 ---
 
